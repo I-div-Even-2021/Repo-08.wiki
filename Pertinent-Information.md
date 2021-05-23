@@ -17,14 +17,14 @@ Table 1 shows the brief requirements for both motor types and the specifications
 
 ![](https://user-images.githubusercontent.com/83869157/119261291-5e185780-bbf4-11eb-914f-c048e551fbb8.png)
 
-# 1.3.	System architecture
+## 1.3.	System architecture
 
 The system architecture is shown in Fig. 2. The main processing unit used in this rope climbing robot is a PIC16F877A microcontroller. This microcontroller is chosen for its small size and low cost. Although the capacity of PIC’s memory is only 14KB [10], it is more than enough as the developed robot requires only simple control process and minimal programming code. All the actuators and sensors are controlled by this single microcontroller.
 
 The power supply of the proposed system is 12V DC voltage which is supplied by a Lithium-Polymer rechargeable battery. The voltage of 12V is supplied directly to the hand-drill DC motor and the regulated 5V voltage supply is used to power up the control board. The microcontroller is used to control LEDs, 3 servo motors and the hand-drill DC motor while receiving signal from a limit switch. Generally, LEDs were used as indicators to indicate the status of the robot. The microcontroller generates pulse-width modulation (PWM) signals to control the servo motors’ rotation angle. Relay is used to switch on the hand-drill DC motor and to separate the control circuit from the high load hand-drill DC motor as a protection from physically damage to the microcontroller.
 
 ![](https://user-images.githubusercontent.com/83869157/119261314-75efdb80-bbf4-11eb-87fd-92c70aa7625f.png)
-# Components Used
+## Components Used
 
 | Component |   Image   | Function | Link |
 |-----------|-----------|----------|------|
@@ -37,8 +37,10 @@ The power supply of the proposed system is 12V DC voltage which is supplied by a
 |IC 7805|<img src="https://camo.githubusercontent.com/2f18f09d9f57a2454806be5aab9ce7e9d55f59863912300389383fd622d0cd00/68747470733a2f2f696d616765732d65752e73736c2d696d616765732d616d617a6f6e2e636f6d2f696d616765732f492f34313953784b70486f564c2e5f53583334325f514c37305f2e6a7067" width="150" height="150">|7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.|[IC 7805](https://www.electronicsforu.com/technology-trends/learn-electronics/7805-ic-voltage-regulator)|
 |Bluetooth Module HC-05|<img src="https://5.imimg.com/data5/AK/TP/MY-9380557/bluetooth-module-hc-05-500x500.jpg" width="150" height="150">| It is designed for transparent wireless serial connection setup.The HC-05 Bluetooth Module can be used in a Master or Slave configuration, making it a great solution for wireless communication.|[Bluetooth](https://components101.com/wireless/hc-05-bluetooth-module)|
 |Jumper Wires|<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/A_few_Jumper_Wires.jpg/1280px-A_few_Jumper_Wires.jpg" width="150" height="150">|Jumper cables is a smaller and more bendable corrugated cable which is used to connect antennas and other components to network cabling.|[Jumper Wire](https://en.wikipedia.org/wiki/Jump_wire)|
-|Gears|<img src="https://upload.wikimedia.org/wikipedia/commons/1/14/Gears_animation.gif" width="150" height="150">|Gear, machine component consisting of a toothed wheel attached to a rotating shaft. Gears operate in pairs to transmit and modify rotary motion and torque (turning force) without slip, the teeth of one gear engaging the teeth on a mating gear|
+|Gears|<img src="https://upload.wikimedia.org/wikipedia/commons/1/14/Gears_animation.gif" width="150" height="150">|Gear, machine component consisting of a toothed wheel attached to a rotating shaft. Gears operate in pairs to transmit and modify rotary motion and torque (turning force) without slip, the teeth of one gear engaging the teeth on a mating gear|[Gear](https://en.wikipedia.org/wiki/Gear)|
 
+## Cost
+This device costs less than Rs.4,000. 
 
 
 

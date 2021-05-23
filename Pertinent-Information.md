@@ -24,6 +24,10 @@ The system architecture is shown in Fig. 2. The main processing unit used in thi
 The power supply of the proposed system is 12V DC voltage which is supplied by a Lithium-Polymer rechargeable battery. The voltage of 12V is supplied directly to the hand-drill DC motor and the regulated 5V voltage supply is used to power up the control board. The microcontroller is used to control LEDs, 3 servo motors and the hand-drill DC motor while receiving signal from a limit switch. Generally, LEDs were used as indicators to indicate the status of the robot. The microcontroller generates pulse-width modulation (PWM) signals to control the servo motors’ rotation angle. Relay is used to switch on the hand-drill DC motor and to separate the control circuit from the high load hand-drill DC motor as a protection from physically damage to the microcontroller.
 
 ![](https://user-images.githubusercontent.com/83869157/119261314-75efdb80-bbf4-11eb-87fd-92c70aa7625f.png)
+## Existing Solution
+### Cable Car
+### Single motor robot
+### Rope walking robot
 ## Components Used
 
 | Component |   Image   | Function | Link |
@@ -50,6 +54,9 @@ This device costs less than Rs.4,000.
 
 ## **References:**
 https://www.researchgate.net/publication/257725374_Piston_Mechanism_Based_Rope_Climbing_Robot
+
+https://www.sciencedirect.com/science/article/pii/S1877705812026100/pdf?md5=aca91180fa79ad11eb1282243e28612c&pid=1-s2.0-S1877705812026100-main.pdf
+
 
 [1]	Murthy, S.S., Raibert, M.H., 1984. 3D Balance in Legged Locomotion: Modeling and Simulation for the One-Legged Case, SIGGRAPH Comput. Graph, p.27.
 

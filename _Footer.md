@@ -4,9 +4,8 @@
 # 1.1.	Robot structure
 
 Fig. 1a shows the conceptual design of the robot, which is based on a box-shaped compartment. Fig. 1b shows the main parts of the robot that performed piston mechanism. Unlike most of other robots’ structures for which the bases were made from metals’ frames, this rope climbing robot’s base frame is a box-shaped compartment made from perspex. Other components and links are attached around the compartment to stabilize and lower its center of gravity to reduce the risk of flipping while in motion. Besides functioning as the base frame, the compartment is also for storage purpose and can be modified to fit with other applications such as gripper for pick-and-load operation. There are 2 clampers that made from servo motors to make sure the robot climbs in the desired directions such as forward, backward, up, down, diagonal and vertical direction. Other than the 2 servo motors used for controlling the climbing direction, an additional 1 unit of servo motor is used to control the opening and closing of the compartment.
+
 ![](https://user-images.githubusercontent.com/83869157/119261246-2dd0b900-bbf4-11eb-827d-af631d1ad309.png)
-
-
 ![](https://user-images.githubusercontent.com/83869157/119261200-01b53800-bbf4-11eb-8ace-b66bb468c5fe.png)
 
 # 1.2.	Piston mechanism
@@ -33,17 +32,26 @@ The power supply of the proposed system is 12V DC voltage which is supplied by a
 https://www.researchgate.net/publication/257725374_Piston_Mechanism_Based_Rope_Climbing_Robot
 
 [1]	Murthy, S.S., Raibert, M.H., 1984. 3D Balance in Legged Locomotion: Modeling and Simulation for the One-Legged Case, SIGGRAPH Comput. Graph, p.27.
+
 [2]	Zeglin, G.J., 1991. Uniroo: A One-Legged Dynamic Hopping Robot. BS Thesis, Department of Mechanical Engineering, Massachusetts Institute of Technology, Cambridge, Massachusetts.
+
 [3]	Fukuoka, Y., Kimura, H., Cohen, A.H., 2003. Adaptive Dynamic Walking of a Quadruped Robot on Irregular Terrain Based on Biological Concepts. The International Journal of Robotics Research, p. 187-202.
+
 [4]	Kimura, H., Fukuoka, Y., Konaga, K., 2001. Adaptive Dynamic Walking of a Quadruped Robot Using a Neural System Model, Advanced Robotics, p.859-876.
+
 [5]	Kaplan, F., Oudeyer, P., Kubinyi, E., Miklosi, A., 2001. “Taming robots with clicker training: a solution for teaching complex behaviours,”
 Proceedings of the European Workshop on Learning Robots.
+
 [6]	Delcomyn, F., Nelson, M. E., 2000. Architectures for a Biomimetic Hexapod Robot, Robotics and Autonomous Systems, p. 5–15.
+
 [7]	Kaya, N., Iwashita, M., Nakasuka, S., Summerer, L., Mankins, J., 2004. “Crawling robots on large web in rocket experiment on furoshiki
 development,” 55th International Astronautical Congress. Vancouver, Canada.
+
 [8]	Nakanishi, J., Fukuda, T., Koditschek, D.E., 2000. “A brachiating robot controller,” IEEE Transactions on Robotics and Automation, pp. 109-123.
+
 [9]	Hewapathirana, N.D., Uddawatta, L., Karunadasa, J.P., Nanayakkara, T., 2009. “Analysis on four legged multipurpose rope climbing robot,”
 International Conference on Industrial and Information Systems (ICIIS). Sri Lanka, India, pp. 505 – 510.
+
 [10]	PIC 16F877A datasheet, 2003. Microchip Technology Inc.
 
 

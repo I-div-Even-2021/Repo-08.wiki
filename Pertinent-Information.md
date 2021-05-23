@@ -1,7 +1,7 @@
-## Piston Mechanism Based Rope Climbing Robot:
+# Piston Mechanism Based Rope Climbing Robot:
 
 
-# 1.1.	Robot structure
+## 1.1.	Robot structure
 
 Fig. 1a shows the conceptual design of the robot, which is based on a box-shaped compartment. Fig. 1b shows the main parts of the robot that performed piston mechanism. Unlike most of other robots’ structures for which the bases were made from metals’ frames, this rope climbing robot’s base frame is a box-shaped compartment made from perspex. Other components and links are attached around the compartment to stabilize and lower its center of gravity to reduce the risk of flipping while in motion. Besides functioning as the base frame, the compartment is also for storage purpose and can be modified to fit with other applications such as gripper for pick-and-load operation. There are 2 clampers that made from servo motors to make sure the robot climbs in the desired directions such as forward, backward, up, down, diagonal and vertical direction. Other than the 2 servo motors used for controlling the climbing direction, an additional 1 unit of servo motor is used to control the opening and closing of the compartment.
 
@@ -9,7 +9,7 @@ Fig. 1a shows the conceptual design of the robot, which is based on a box-shaped
 ![](https://user-images.githubusercontent.com/83869157/119261200-01b53800-bbf4-11eb-8ace-b66bb468c5fe.png)Fig.1b
 
 
-# 1.2.	Piston mechanism
+## 1.2.	Piston mechanism
 
 As shown in Fig. 1b, the piston mechanism consists of crank, connecting rod and end bar. A DC motor is connected with the crank to rotate it. When the crank is rotated, angular motion of the crank is converted into linear motion of the end bar and input torque from the DC motor is transformed into linear force on the robot. In order for the linear motion to succeed, the end bar is attached to a slider, as shown in Fig. 1b, so that the slider will guides the end to move in linear direction. Then, with the help from the 2 clampers, the linear motion will be used to climb the rope.
 
@@ -37,6 +37,7 @@ The power supply of the proposed system is 12V DC voltage which is supplied by a
 |IC 7805|<img src="https://camo.githubusercontent.com/2f18f09d9f57a2454806be5aab9ce7e9d55f59863912300389383fd622d0cd00/68747470733a2f2f696d616765732d65752e73736c2d696d616765732d616d617a6f6e2e636f6d2f696d616765732f492f34313953784b70486f564c2e5f53583334325f514c37305f2e6a7067" width="150" height="150">|7805 IC, a member of 78xx series of fixed linear voltage regulators used to maintain such fluctuations, is a popular voltage regulator integrated circuit (IC). The xx in 78xx indicates the output voltage it provides. 7805 IC provides +5 volts regulated power supply with provisions to add a heat sink.|[IC 7805](https://www.electronicsforu.com/technology-trends/learn-electronics/7805-ic-voltage-regulator)|
 |Bluetooth Module HC-05|<img src="https://5.imimg.com/data5/AK/TP/MY-9380557/bluetooth-module-hc-05-500x500.jpg" width="150" height="150">| It is designed for transparent wireless serial connection setup.The HC-05 Bluetooth Module can be used in a Master or Slave configuration, making it a great solution for wireless communication.|[Bluetooth](https://components101.com/wireless/hc-05-bluetooth-module)|
 |Jumper Wires|<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/A_few_Jumper_Wires.jpg/1280px-A_few_Jumper_Wires.jpg" width="150" height="150">|Jumper cables is a smaller and more bendable corrugated cable which is used to connect antennas and other components to network cabling.|[Jumper Wire](https://en.wikipedia.org/wiki/Jump_wire)|
+|Gears|<img src="https://upload.wikimedia.org/wikipedia/commons/1/14/Gears_animation.gif" width="150" height="150">|Gear, machine component consisting of a toothed wheel attached to a rotating shaft. Gears operate in pairs to transmit and modify rotary motion and torque (turning force) without slip, the teeth of one gear engaging the teeth on a mating gear|
 
 
 

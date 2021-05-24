@@ -26,11 +26,11 @@ The tri-cable course in Kitzbühel bridges 3.7 km, connecting the Hahnenkamm/Pen
 ## 2.Rope traversing robot:
 
 The aim of this summer project, under Robotics Club IIT Kanpur, is to make an "AUTONOMOUS ROPE TRAVERSING "bot. In mechanical part we have used "Rack & Pinion" mechanism for translation of the bot while "Lead Screw" as gripping mechanism. We have used high torque DC Motors to serve our purpose. In electronic part we have used arduino, motor drivers and current sensors, to make it an autonomous one so that it can adjust its gripper according to diameter of rope.
-http://students.iitk.ac.in/roboclub/
-https://www.facebook.com/roboclubiitk...
-https://www.facebook.com/sntiitk
 
 <img src="https://user-images.githubusercontent.com/83869157/119290268-d53c0300-bc69-11eb-82ae-ab62e9931033.png">
+
+
+https://www.facebook.com/sntiitk
 
 ## 3.ME112 Sloth robot project
 
@@ -43,14 +43,38 @@ A rope climbing robot using four bar mechanism, which enables the robot to climb
 The robot uses a pair of identical four bar mechanisms, with 180º phase shift. The robot has two inverted L-shaped legs on the front side and a supporting pulley on the rear, using these it traverses across the rope. Hence, the design structure and complexity is less than the four-legged robots. Kinematic modeling is done using “Linkage” software and the desired coupler curve is obtained after simulation. The robot's mechanism is built using customized acrylic linkages and the body by using foam board. The input crank in the four bar mechanism is driven by a geared DC motor. The Robot’s movement is controlled wirelessly by TX2/RX2 radio frequency module.
 
 ### Components Used
-1.Micro Controller
-2.DC Motor dropping
-3.IR Sensors
-4.RF Modules
-5.Relays
-6.Battery
+* Micro Controller
+* DC Motor dropping
+* IR Sensors
+* RF Modules
+* Relays
+* Battery
 
 https://www.youtube.com/watch?v=rBT2Zo-PL0w&t=543s
+
+# DIY Projects
+
+## 1.The paper clip machine
+
+The robot is built with items which are easily available at home. The arms are made of Paper clips. It is a four arm robot which moves on the rope with alternate changing positions of the arm. The robot is powered by 5V DC battery and the motion is contributed by the DC motor of required rpm. This robot is not built to carry materials from an origin to a destination.
+
+Materials used:
+
+* 5V DC battery.
+* DC Motor.
+* Paper clips.
+* Card board.
+
+https://www.youtube.com/watch?v=LDC5t2SaqJ8
+
+## 2.The Rope Car Bot
+
+![](https://1.bp.blogspot.com/-A7ETPl0ZQrk/WdcQBauPpjI/AAAAAAAAIr4/9OuYHh75clo-XcIHDsTft363vY3AF8iVQCLcBGAs/s1600/8.jpg)
+
+The car robot consists of a platform which is made with the help of 2 short rectangular plates and L angles. both the plates are added with the help of flexible strips.using the plate make L shape with the help of one L angle and a square plate.Add a motor in the center hole of second row of the square plate.now add a filler and wheel to the motor and lock it with the shaft stopper,make one more L shape as the last was made.now fix both the L shape on the top of the platform and make sure both the wheels are alinged.now add one-one IR sensor on the both sides of platform alinged with the wheel.do wiring and connect the brain to the robot.
+
+
+https://www.youtube.com/watch?v=h0R1OUNKOWg
 
 
 # ```Piston Mechanism Based Rope Climbing Robot:```

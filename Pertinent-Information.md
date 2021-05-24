@@ -9,6 +9,18 @@
 
 # Existing Solutions
 ### Cable Car
+#EXAMPLE: The tri-cable gondola lift in Kitzbühel
+
+The tri-cable course in Kitzbühel bridges 3.7 km, connecting the Hahnenkamm/Pengelstein and Jochberg/Resterhöhe skiing regions. The Kitzbühel cable car needs only one supporting pillar, so the cables have a span width of of 2.5 km. The highest point reached by the gondola is 400m above the ground - quite dizzying! Yet the 3S technology prevents swaying and rocking, keeping the 24 cabins always steady and ready to deliver passengers to their destination in only 9 minutes. If you are particularly adventurous and don't mind hights, the glass-bottom panorama gondola is for you. 
+
+#All information at a glance: -
+Speed: 7 m/s 
+Travel time: 9 minutes 
+Number of cabins: 24 
+Length: 3,7 km 
+Passengers/ hour: 4.200
+
+
 ### Single motor robot
 ### Rope walking robot
 ## Components Used

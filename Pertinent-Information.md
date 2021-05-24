@@ -29,6 +29,8 @@ http://students.iitk.ac.in/roboclub/
 https://www.facebook.com/roboclubiitk...
 https://www.facebook.com/sntiitk
 
+<img src="https://user-images.githubusercontent.com/83869157/119290268-d53c0300-bc69-11eb-82ae-ab62e9931033.png">
+
 
 ## Components Used
 

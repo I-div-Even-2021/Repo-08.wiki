@@ -19,10 +19,9 @@ Travel time: 9 minutes
 Number of cabins: 24 
 Length: 3,7 km 
 Passengers/ hour: 4.200
-https://user-images.githubusercontent.com/83869157/119289227-d0764f80-bc67-11eb-893d-8fb8aba40c60.png
+<img src="https://user-images.githubusercontent.com/83869157/119289227-d0764f80-bc67-11eb-893d-8fb8aba40c60.png">
 
-https://user-images.githubusercontent.com/83869157/119289201-c5bbba80-bc67-11eb-898f-4584a46de27d.png
-
+<img src=https://user-images.githubusercontent.com/83869157/119289201-c5bbba80-bc67-11eb-898f-4584a46de27d.png">
 
 ### Single motor robot
 ### Rope walking robot

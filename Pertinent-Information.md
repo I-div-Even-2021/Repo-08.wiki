@@ -32,6 +32,25 @@ https://www.facebook.com/sntiitk
 
 <img src="https://user-images.githubusercontent.com/83869157/119290268-d53c0300-bc69-11eb-82ae-ab62e9931033.png">
 
+## 3.ME112 Sloth robot project
+
+![](https://camo.githubusercontent.com/5f083b904d265f49b6d14f9f6a1d3f5c469a236711c5603043aa6a8645068d96/68747470733a2f2f692e7974696d672e636f6d2f76692f724254325a6f2d504c30772f6d617872657364656661756c742e6a7067)
+
+### Introduction
+A rope climbing robot using four bar mechanism, which enables the robot to climb over an inclined ropeway. In this research, our main aim is to achieve a desired coupler curve using a four bar mechanism.
+
+### Mechanism
+The robot uses a pair of identical four bar mechanisms, with 180º phase shift. The robot has two inverted L-shaped legs on the front side and a supporting pulley on the rear, using these it traverses across the rope. Hence, the design structure and complexity is less than the four-legged robots. Kinematic modeling is done using “Linkage” software and the desired coupler curve is obtained after simulation. The robot's mechanism is built using customized acrylic linkages and the body by using foam board. The input crank in the four bar mechanism is driven by a geared DC motor. The Robot’s movement is controlled wirelessly by TX2/RX2 radio frequency module.
+
+### Components Used
+1.Micro Controller
+2.DC Motor dropping
+3.IR Sensors
+4.RF Modules
+5.Relays
+6.Battery
+
+https://www.youtube.com/watch?v=rBT2Zo-PL0w&t=543s
 
 
 # ```Piston Mechanism Based Rope Climbing Robot:```

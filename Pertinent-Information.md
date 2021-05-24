@@ -1,5 +1,6 @@
 # Introduction
 >
+The main purpose of building rope walking robots is that they can be used to transport Domestic materials to a destination at finite distance via a rope. Some robots provide space inside the body to store the material and some have an arm which holds the material which has to be transported.The alternating clipping of the arms of the robot helps it to move forward on the rope.
 
 # The Sources searched for collecting the Information 
 * Internet

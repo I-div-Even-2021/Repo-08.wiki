@@ -25,6 +25,7 @@ Passengers/ hour: 4.200
 
 ### Single motor robot
 ### Rope walking robot
+<img src="https://www.bing.com/images/search?view=detailV2&ccid=VrVYyW%2F%2F&id=082AC2A199B655D0CF21A176B72A60CDD91C6790&thid=OIP.VrVYyW__Q9papiTHL9GPJAHaEK&mediaurl=https%3A%2F%2Fi.ytimg.com%2Fvi%2FQ6Hnacpdfyw%2Fmaxresdefault.jpg&exph=720&expw=1280&q=rope+walking+robot&simid=608000587046261640&ck=0AD5F03E0708B1E23587AB0DE9FB0CB8&selectedindex=2&form=EX0023&adlt=demote&shtp=GetUrl&shid=7350d6cd-b08c-4ace-9bdc-8df36d2b45a9&shtk=SG93IHRvIE1ha2UgQSBSb3BlIFdhbGtpbmcgUk9CT1QgRnJvbSBEQyBNb3RvciAtIFNjaWVuY2UgUHJvamVjdCBSb2JvdCAuLi4%3D&shdk=Rm91bmQgb24gQmluZyBmcm9tIHd3dy55b3V0dWJlLmNvbQ%3D%3D&shhk=Upp7vwSSSi26TYVlmXLup0QFZJX3Ra23ZFYQx4jJlaQ%3D&shth=OSH.2mW28QCJI%252BSdSNZ%252Fa10Owg">
 ## Components Used
 
 

@@ -23,8 +23,12 @@ Passengers/ hour: 4.200
 
 <img src="https://user-images.githubusercontent.com/83869157/119289201-c5bbba80-bc67-11eb-898f-4584a46de27d.png">
 
-### Single motor robot
-### Rope walking robot
+###Rope traversing robot:
+The aim of this summer project, under Robotics Club IIT Kanpur, is to make an "AUTONOMOUS ROPE TRAVERSING "bot. In mechanical part we have used "Rack & Pinion" mechanism for translation of the bot while "Lead Screw" as gripping mechanism. We have used high torque DC Motors to serve our purpose. In electronic part we have used arduino, motor drivers and current sensors, to make it an autonomous one so that it can adjust its gripper according to diameter of rope.
+http://students.iitk.ac.in/roboclub/
+https://www.facebook.com/roboclubiitk...
+https://www.facebook.com/sntiitk
+
 
 ## Components Used
 

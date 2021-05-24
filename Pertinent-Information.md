@@ -8,22 +8,23 @@
 * Online Sites
 
 # Existing Solutions
-### Cable Car
-#EXAMPLE: The tri-cable gondola lift in Kitzbühel
+## 1.Cable Car
+### EXAMPLE: The tri-cable gondola lift in Kitzbühel
 
 The tri-cable course in Kitzbühel bridges 3.7 km, connecting the Hahnenkamm/Pengelstein and Jochberg/Resterhöhe skiing regions. The Kitzbühel cable car needs only one supporting pillar, so the cables have a span width of of 2.5 km. The highest point reached by the gondola is 400m above the ground - quite dizzying! Yet the 3S technology prevents swaying and rocking, keeping the 24 cabins always steady and ready to deliver passengers to their destination in only 9 minutes. If you are particularly adventurous and don't mind hights, the glass-bottom panorama gondola is for you. 
 
-#All information at a glance: -
-Speed: 7 m/s 
-Travel time: 9 minutes 
-Number of cabins: 24 
-Length: 3,7 km 
-Passengers/ hour: 4.200
+### All information at a glance: -
+* Speed: 7 m/s 
+* Travel time: 9 minutes 
+* Number of cabins: 24 
+* Length: 3,7 km 
+* Passengers/ hour: 4.200
 <img src="https://user-images.githubusercontent.com/83869157/119289227-d0764f80-bc67-11eb-893d-8fb8aba40c60.png">
 
 <img src="https://user-images.githubusercontent.com/83869157/119289201-c5bbba80-bc67-11eb-898f-4584a46de27d.png">
 
-### ## Rope traversing robot:
+## 2.Rope traversing robot:
+
 The aim of this summer project, under Robotics Club IIT Kanpur, is to make an "AUTONOMOUS ROPE TRAVERSING "bot. In mechanical part we have used "Rack & Pinion" mechanism for translation of the bot while "Lead Screw" as gripping mechanism. We have used high torque DC Motors to serve our purpose. In electronic part we have used arduino, motor drivers and current sensors, to make it an autonomous one so that it can adjust its gripper according to diameter of rope.
 http://students.iitk.ac.in/roboclub/
 https://www.facebook.com/roboclubiitk...
@@ -33,7 +34,7 @@ https://www.facebook.com/sntiitk
 
 
 
-# Piston Mechanism Based Rope Climbing Robot:
+# ```Piston Mechanism Based Rope Climbing Robot:```
 
 
 ## 1.1.	Robot structure

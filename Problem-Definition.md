@@ -47,7 +47,7 @@
 
 * The Budget to build the Bot must not exceed Rs.4,000.
 * The Bot must be manufactured within 3months.
-* The Dimension of the bot must not exceed 2ft*2ft*2ft.
+* The Dimension of the bot must not exceed 2ftx2ftx2ft.
 * The maximum weight of the Payload must be 200gms.
 * The Payload must not be picked and placed but instead it must be hanged to the Bot.
 * The Bot must be able to cover a distance of 3meters at least.
@@ -56,7 +56,7 @@
 
 # ``` Problem Definition 1.2```
 
-**There is a need of construction of a semi-automatic, light- weighted, battery-operated robot which can walk on the rope with a payload of any shape hanging from it of any desired shape. Also, the bot must be easy to operate and able to walk on different kinds of ropes. The minimum distance it should cover is 3m. The cost of construction shouldn’t exceed Rs.4000 and of dimensions less than 2ftX 2ftX2ft. The maximum payload to carry is 200g and should be completed within 3 months of time.**
+**There is a need of construction of a semi-automatic, light- weighted, battery-operated robot which can walk on the rope with a payload of any shape hanging from it of any desired shape. Also, the bot must be easy to operate and able to walk on different kinds of ropes. The minimum distance it should cover is 3m. The cost of construction shouldn’t exceed Rs.4000 and of dimensions less than 2ftX2ftX2ft. The maximum payload to carry is 200g and should be completed within 3 months of time.**
 
 
 
@@ -71,6 +71,6 @@
 
 # ``` Problem Definition 1.3```
 
-**There is a need of construction of a semi-automatic, light- weighted, battery-operated robot which can walk on the rope with a payload of any shape hanging from it of any desired shape. Also, the bot must be easy to operate and able to walk on different kinds of ropes. The minimum distance it should cover is 3m. The cost of construction shouldn’t exceed Rs.4000 and of dimensions less than 2ftX 2ftX2ft. The maximum payload to carry is 200g and should be completed within 3 months of time. The bot is required to walk on ropes and be controlled to start and stop with a help of controller which alerts the user on doing so. The bot should also automatically stop when encountered by an object on the way using infrared rays.**
+**There is a need of construction of a semi-automatic, light- weighted, battery-operated robot which can walk on the rope with a payload of any shape hanging from it of any desired shape. Also, the bot must be easy to operate and able to walk on different kinds of ropes. The minimum distance it should cover is 3m. The cost of construction shouldn’t exceed Rs.4000 and of dimensions less than 2ftX2ftX2ft. The maximum payload to carry is 200g and should be completed within 3 months of time. The bot is required to walk on ropes and be controlled to start and stop with a help of controller which alerts the user on doing so. The bot should also automatically stop when encountered by an object on the way using infrared rays.**
 
 

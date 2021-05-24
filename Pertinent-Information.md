@@ -64,6 +64,13 @@ Fig. 1a shows the conceptual design of the robot, which is based on a box-shaped
 ![](https://user-images.githubusercontent.com/83869157/119261200-01b53800-bbf4-11eb-8ace-b66bb468c5fe.png)Fig.1b
 
 
+### Rope walking robot with a dc motor:
+The design of a rope climbing robot was an exercise in bio-mimicry, an attempt in copying the exact motion of a sloth bear while climbing. The advantages of bio-mimicry are well known, but the true justification is that since much of the proposed robotic behavior already has precise analogies in nature, it is reasonable to copy them for our applications. Biological systems, having evolved over millions of years, provide us proven and efficient solutions to problems of navigation, motion, sensing and searching. Such a design based on a biological organism, if perfected, would be much better than its conventional counterparts. The design which results from this exercise is quite robust, versatile and has many potential applications in industry.
+
+Reference: https://youtu.be/wf1PnkOjXMw
+
+
+
 ## 1.2.	Piston mechanism
 
 As shown in Fig. 1b, the piston mechanism consists of crank, connecting rod and end bar. A DC motor is connected with the crank to rotate it. When the crank is rotated, angular motion of the crank is converted into linear motion of the end bar and input torque from the DC motor is transformed into linear force on the robot. In order for the linear motion to succeed, the end bar is attached to a slider, as shown in Fig. 1b, so that the slider will guides the end to move in linear direction. Then, with the help from the 2 clampers, the linear motion will be used to climb the rope.

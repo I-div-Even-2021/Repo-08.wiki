@@ -1,6 +1,6 @@
 # Introduction
 >
-The main purpose of building rope walking robots is that they can be used to transport Domestic materials to a destination at finite distance via a rope. Some robots provide space inside the body to store the material and some have an arm which holds the material which has to be transported.The alternating clipping of the arms of the robot helps it to move forward on the rope.
+The main purpose of building rope walking robots is that they can be used to transport Domestic materials to a destination at a finite distance via a rope. Some robots provide space inside the body to store the material and some have an arm that holds the material which has to be transported. The alternating clipping of the arms of the robot helps it to move forward on the rope.
 
 # The Sources searched for collecting the Information 
 * Internet
@@ -12,7 +12,7 @@ The main purpose of building rope walking robots is that they can be used to tra
 ## 1.Cable Car
 ### EXAMPLE: The tri-cable gondola lift in Kitzbühel
 
-The tri-cable course in Kitzbühel bridges 3.7 km, connecting the Hahnenkamm/Pengelstein and Jochberg/Resterhöhe skiing regions. The Kitzbühel cable car needs only one supporting pillar, so the cables have a span width of of 2.5 km. The highest point reached by the gondola is 400m above the ground - quite dizzying! Yet the 3S technology prevents swaying and rocking, keeping the 24 cabins always steady and ready to deliver passengers to their destination in only 9 minutes. If you are particularly adventurous and don't mind hights, the glass-bottom panorama gondola is for you. 
+The tri-cable course in Kitzbühel bridges 3.7 km, connecting the Hahnenkamm/Pengelstein and Jochberg/Resterhöhe skiing regions. The Kitzbühel cable car needs only one supporting pillar, so the cables have a span width of 2.5 km. The highest point reached by the Gondola is 400m above the ground - quite dizzying! Yet the 3S technology prevents swaying and rocking, keeping the 24 cabins always steady and ready to deliver passengers to their destination in only 9 minutes. If you are particularly adventurous and don't mind heights, the glass-bottom panorama gondola is for you. 
 
 ### All information at a glance: -
 * Speed: 7 m/s 
@@ -26,7 +26,7 @@ The tri-cable course in Kitzbühel bridges 3.7 km, connecting the Hahnenkamm/Pen
 
 ## 2.Rope traversing robot:
 
-The aim of this summer project, under Robotics Club IIT Kanpur, is to make an "AUTONOMOUS ROPE TRAVERSING "bot. In mechanical part we have used "Rack & Pinion" mechanism for translation of the bot while "Lead Screw" as gripping mechanism. We have used high torque DC Motors to serve our purpose. In electronic part we have used arduino, motor drivers and current sensors, to make it an autonomous one so that it can adjust its gripper according to diameter of rope.
+The aim of this summer project, under Robotics Club IIT Kanpur, is to make an "AUTONOMOUS ROPE TRAVERSING "bot. In the mechanical part, we have used the "Rack & Pinion" mechanism for translation of the bot while "Lead Screw" as a gripping mechanism. We have used high torque DC Motors to serve our purpose. In the electronic part, we have used Arduino, motor drivers, and current sensors, to make it an autonomous one so that it can adjust its gripper according to the diameter of the rope.
 
 <img src="https://user-images.githubusercontent.com/83869157/119290268-d53c0300-bc69-11eb-82ae-ab62e9931033.png">
 
@@ -41,7 +41,7 @@ https://www.facebook.com/sntiitk
 A rope climbing robot using four bar mechanism, which enables the robot to climb over an inclined ropeway. In this research, our main aim is to achieve a desired coupler curve using a four bar mechanism.
 
 ### Mechanism
-The robot uses a pair of identical four bar mechanisms, with 180º phase shift. The robot has two inverted L-shaped legs on the front side and a supporting pulley on the rear, using these it traverses across the rope. Hence, the design structure and complexity is less than the four-legged robots. Kinematic modeling is done using “Linkage” software and the desired coupler curve is obtained after simulation. The robot's mechanism is built using customized acrylic linkages and the body by using foam board. The input crank in the four bar mechanism is driven by a geared DC motor. The Robot’s movement is controlled wirelessly by TX2/RX2 radio frequency module.
+The robot uses a pair of identical four-bar mechanisms, with a 180º phase shift. The robot has two inverted L-shaped legs on the front side and a supporting pulley on the rear, using these it traverses across the rope. Hence, the design structure and complexity are less than the four-legged robots. Kinematic modeling is done using “Linkage” software and the desired coupler curve is obtained after simulation. The robot's mechanism is built using customized acrylic linkages and the body by using foam board. The input crank in the four-bar mechanism is driven by a geared DC motor. The Robot’s movement is controlled wirelessly by TX2/RX2 radio frequency module.
 
 ### Components Used
 * Micro Controller
@@ -57,7 +57,7 @@ https://www.youtube.com/watch?v=rBT2Zo-PL0w&t=543s
 
 ## 1.The paper clip machine
 
-The robot is built with items which are easily available at home. The arms are made of Paper clips. It is a four arm robot which moves on the rope with alternate changing positions of the arm. The robot is powered by 5V DC battery and the motion is contributed by the DC motor of required rpm. This robot is not built to carry materials from an origin to a destination.
+The robot is built with items that are easily available at home. The arms are made of Paper clips. It is a four-arm robot that moves on the rope with alternate changing positions of the arm. The robot is powered by a 5V DC battery and the motion is contributed by the DC motor of required rpm. This robot is not built to carry materials from an origin to a destination.
 
 Materials used:
 
@@ -72,7 +72,8 @@ https://www.youtube.com/watch?v=LDC5t2SaqJ8
 
 ![](https://1.bp.blogspot.com/-A7ETPl0ZQrk/WdcQBauPpjI/AAAAAAAAIr4/9OuYHh75clo-XcIHDsTft363vY3AF8iVQCLcBGAs/s1600/8.jpg)
 
-The car robot consists of a platform which is made with the help of 2 short rectangular plates and L angles. both the plates are added with the help of flexible strips.using the plate make L shape with the help of one L angle and a square plate.Add a motor in the center hole of second row of the square plate.now add a filler and wheel to the motor and lock it with the shaft stopper,make one more L shape as the last was made.now fix both the L shape on the top of the platform and make sure both the wheels are alinged.now add one-one IR sensor on the both sides of platform alinged with the wheel.do wiring and connect the brain to the robot.
+The car robot consists of a platform that is made with the help of 2 short rectangular plates and L angles. both the plates are added with the help of flexible strips. Using the plate make an L shape with the help of one L angle and a square plate. Add a motor in the center hole of the second row of the square plate. Now add a filler and wheel to the motor and lock it with the shaft stopper, make one more L shape as the last was made. Now fix both the L shape on the top of the platform and make sure both the wheels are aligned. Now add one-one IR sensor on both sides of the platform aligned with the wheel.do wiring and connect the brain to the robot.
+
 
 
 https://www.youtube.com/watch?v=h0R1OUNKOWg
@@ -83,14 +84,14 @@ https://www.youtube.com/watch?v=h0R1OUNKOWg
 
 ## 1.1.	Robot structure
 
-Fig. 1a shows the conceptual design of the robot, which is based on a box-shaped compartment. Fig. 1b shows the main parts of the robot that performed piston mechanism. Unlike most of other robots’ structures for which the bases were made from metals’ frames, this rope climbing robot’s base frame is a box-shaped compartment made from perspex. Other components and links are attached around the compartment to stabilize and lower its center of gravity to reduce the risk of flipping while in motion. Besides functioning as the base frame, the compartment is also for storage purpose and can be modified to fit with other applications such as gripper for pick-and-load operation. There are 2 clampers that made from servo motors to make sure the robot climbs in the desired directions such as forward, backward, up, down, diagonal and vertical direction. Other than the 2 servo motors used for controlling the climbing direction, an additional 1 unit of servo motor is used to control the opening and closing of the compartment.
+Fig. 1a shows the conceptual design of the robot, which is based on a box-shaped compartment. Fig. 1b shows the main parts of the robot that performed the piston mechanism. Unlike most other robots’ structures for which the bases were made from metal frames, this rope climbing robot’s base frame is a box-shaped compartment made from perspex. Other components and links are attached around the compartment to stabilize and lower its center of gravity to reduce the risk of flipping while in motion. Besides functioning as the base frame, the compartment is also for storage purposes and can be modified to fit with other applications such as gripper for pick-and-load operation. There are 2 clampers made from servo motors to make sure the robot climbs in the desired directions such as forward, backward, up, down, diagonal and vertical direction. Other than the 2 servo motors used for controlling the climbing direction, an additional 1 unit of a servo motor is used to control the opening and closing of the compartment.
 
 ![](https://user-images.githubusercontent.com/83869157/119261246-2dd0b900-bbf4-11eb-827d-af631d1ad309.png)Fig.1a
 ![](https://user-images.githubusercontent.com/83869157/119261200-01b53800-bbf4-11eb-8ace-b66bb468c5fe.png)Fig.1b
 
 
 ### Rope walking robot with a dc motor:
-The design of a rope climbing robot was an exercise in bio-mimicry, an attempt in copying the exact motion of a sloth bear while climbing. The advantages of bio-mimicry are well known, but the true justification is that since much of the proposed robotic behavior already has precise analogies in nature, it is reasonable to copy them for our applications. Biological systems, having evolved over millions of years, provide us proven and efficient solutions to problems of navigation, motion, sensing and searching. Such a design based on a biological organism, if perfected, would be much better than its conventional counterparts. The design which results from this exercise is quite robust, versatile and has many potential applications in industry.
+The design of a rope climbing robot was an exercise in bio-mimicry, an attempt in copying the exact motion of a sloth bear while climbing. The advantages of bio-mimicry are well known, but the true justification is that since much of the proposed robotic behavior already has precise analogies in nature, it is reasonable to copy them for our applications. Biological systems, having evolved over millions of years, provide us proven and efficient solutions to problems of navigation, motion, sensing, and searching. Such a design based on a biological organism, if perfected, would be much better than its conventional counterparts. The design which results from this exercise is quite robust, versatile, and has many potential applications in the industry.
 
 Reference: https://youtu.be/wf1PnkOjXMw
 
@@ -98,7 +99,7 @@ Reference: https://youtu.be/wf1PnkOjXMw
 
 ## 1.2.	Piston mechanism
 
-As shown in Fig. 1b, the piston mechanism consists of crank, connecting rod and end bar. A DC motor is connected with the crank to rotate it. When the crank is rotated, angular motion of the crank is converted into linear motion of the end bar and input torque from the DC motor is transformed into linear force on the robot. In order for the linear motion to succeed, the end bar is attached to a slider, as shown in Fig. 1b, so that the slider will guides the end to move in linear direction. Then, with the help from the 2 clampers, the linear motion will be used to climb the rope.
+As shown in Fig. 1b, the piston mechanism consists of a crank, connecting rod, and end bar. A DC motor is connected with the crank to rotate it. When the crank is rotated, the angular motion of the crank is converted into linear motion of the end bar and input torque from the DC motor is transformed into linear force on the robot. In order for the linear motion to succeed, the end bar is attached to a slider, as shown in Fig. 1b, so that the slider will guide the end to move in a linear direction. Then, with the help of the 2 clampers, the linear motion will be used to climb the rope.
 
 Table 1 shows the brief requirements for both motor types and the specifications of both motor types.
 
@@ -106,9 +107,9 @@ Table 1 shows the brief requirements for both motor types and the specifications
 
 ## 1.3.	System architecture
 
-The system architecture is shown in Fig. 2. The main processing unit used in this rope climbing robot is a PIC16F877A microcontroller. This microcontroller is chosen for its small size and low cost. Although the capacity of PIC’s memory is only 14KB [10], it is more than enough as the developed robot requires only simple control process and minimal programming code. All the actuators and sensors are controlled by this single microcontroller.
+The system architecture is shown in Fig. 2. The main processing unit used in this rope climbing robot is a PIC16F877A microcontroller. This microcontroller is chosen for its small size and low cost. Although the capacity of PIC’s memory is only 14KB [10], it is more than enough as the developed robot requires only a simple control process and minimal programming code. All the actuators and sensors are controlled by this single microcontroller.
 
-The power supply of the proposed system is 12V DC voltage which is supplied by a Lithium-Polymer rechargeable battery. The voltage of 12V is supplied directly to the hand-drill DC motor and the regulated 5V voltage supply is used to power up the control board. The microcontroller is used to control LEDs, 3 servo motors and the hand-drill DC motor while receiving signal from a limit switch. Generally, LEDs were used as indicators to indicate the status of the robot. The microcontroller generates pulse-width modulation (PWM) signals to control the servo motors’ rotation angle. Relay is used to switch on the hand-drill DC motor and to separate the control circuit from the high load hand-drill DC motor as a protection from physically damage to the microcontroller.
+The power supply of the proposed system is 12V DC voltage which is supplied by a Lithium-Polymer rechargeable battery. The voltage of 12V is supplied directly to the hand-drill DC motor and the regulated 5V voltage supply is used to power up the control board. The microcontroller is used to control LEDs, 3 servo motors, and the hand-drill DC motor while receiving the signal from a limit switch. Generally, LEDs were used as indicators to indicate the status of the robot. The microcontroller generates pulse-width modulation (PWM) signals to control the servo motors’ rotation angle. Relay is used to switch on the hand-drill DC motor and to separate the control circuit from the high load hand-drill DC motor as protection from physical damage to the microcontroller.
 
 ![](https://user-images.githubusercontent.com/83869157/119261314-75efdb80-bbf4-11eb-87fd-92c70aa7625f.png)
 

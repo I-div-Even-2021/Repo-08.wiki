@@ -65,12 +65,13 @@
 * The Bot walks on ropes.
 * It can be stopped and start in between with the help of a controller.
 * It can alert the user during start, stop and emergencies.
-* The bot should facilitate infra-red rays to locate objects nearby and stop automatically.
+* The bot should facilitate infra-red rays to locate objects nearby and alert the user.
+* The user can set the ON and OFF of the use of the infra-red rays.
 
 
 
 # ``` Problem Definition 1.3```
 
-**There is a need of construction of a semi-automatic, light- weighted, battery-operated robot which can walk on the rope with a payload of any shape hanging from it of any desired shape. Also, the bot must be easy to operate and able to walk on different kinds of ropes. The minimum distance it should cover is 3m. The cost of construction shouldn’t exceed Rs.4000 and of dimensions less than 2ftX2ftX2ft. The maximum payload to carry is 200g and should be completed within 3 months of time. The bot is required to walk on ropes and be controlled to start and stop with a help of controller which alerts the user on doing so. The bot should also automatically stop when encountered by an object on the way using infrared rays.**
+**There is a need of construction of a semi-automatic, light- weighted, battery-operated robot which can walk on the rope with a payload of any shape hanging from it of any desired shape. Also, the bot must be easy to operate and able to walk on different kinds of ropes. The minimum distance it should cover is 3m. The cost of construction shouldn’t exceed Rs.4000 and of dimensions less than 2ftX2ftX2ft. The maximum payload to carry is 200g and should be completed within 3 months of time. The bot is required to walk on ropes and be controlled to start and stop with a help of controller which alerts the user on doing so. The bot should also automatically stop when encountered by an object on the way using infrared rays, whose ON and OFF situations can be set by the user.**
 
 

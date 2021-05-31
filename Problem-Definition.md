@@ -49,7 +49,7 @@
 * The Dimension of the bot must not exceed 2ftx2ftx2ft.
 * The maximum weight of the Payload must be 200gms.
 * The Payload must not be picked and placed but instead it must be hanged to the Bot.
-* The Bot must be able to cover a distance of 3meters at least.
+* The Bot must be able to cover a distance of 3meters in 1 minute at least.
 
 
 

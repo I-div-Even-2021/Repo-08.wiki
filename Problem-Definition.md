@@ -26,11 +26,11 @@
 
 # Identifying Client's Objectives
 
-* The Bot must be semi-automatic.
-* The Bot must be light-weight.
-* The Bot must be User Friendly.
+* The Bot is semi-automatic.
+* It is light-weight.
+* It is be easy to use, i.e. it is User Friendly.
 * The Bot is battery operated.
-* The Payload must be hanged at the bottom of the bot.
+* The Payload is hanged at the bottom of the bot.
 * The Payload can be of any shape.
 * The Bot must be able to walk on different kinds of ropes.
 
@@ -63,8 +63,8 @@
 # Identifying Client's Functions
 
 * The Bot walks on ropes.
-* The Bot can be stopped and start in between with the help of a controller.
-* The Bot can take up user inputs and alert the user.
+* It can be stopped and start in between with the help of a controller.
+* It can alert the user during start, stop and emergencies.
 * The bot should facilitate infra-red rays to locate objects nearby and stop automatically.
 
 

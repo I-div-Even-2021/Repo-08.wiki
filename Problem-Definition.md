@@ -28,11 +28,10 @@
 
 * The Bot is semi-automatic.
 * It is light-weight.
-* It is be easy to use, i.e. it is User Friendly.
-* The Bot is battery operated.
+* It is User Friendly.
+* The Bot is powered by a battery.
 * The Payload is hanged at the bottom of the bot.
 * The Payload can be of any shape.
-* The Bot must be able to walk on different kinds of ropes.
 
 >
 
@@ -64,6 +63,7 @@
 
 * The Bot walks on ropes.
 * It can be stopped and start in between with the help of a controller.
+* The Bot must be able to walk on different kinds of ropes.
 * It can alert the user during start, stop and emergencies.
 * The bot should facilitate infra-red rays to locate objects nearby and alert the user.
 * The user can set the ON and OFF of the use of the infra-red rays.

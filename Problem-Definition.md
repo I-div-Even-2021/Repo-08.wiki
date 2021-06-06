@@ -67,6 +67,8 @@
 * It can alert the user during start, stop and emergencies.
 * The bot should facilitate infra-red rays to locate objects nearby and alert the user.
 * The user can set the ON and OFF of the use of the infra-red rays.
+* The battery must be rechargeable.
+
 
 
 

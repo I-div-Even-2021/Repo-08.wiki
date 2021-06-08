@@ -3,22 +3,23 @@
 ### Task 1: Assign weights to the objectives
 |  Objective   | Weights |
 |--------------|---------|
-|Safety||
-|Ease of Use||
-|Portability||
-|Use of standard parts||
-|Cost||
+|Safety|8|
+|Ease of Use|6|
+|Portability|7|
+|Use of standard parts|6|
+|Cost|3|
 
 ### Task 2 : Write Pugh chart for the 4 alternative designs shown in figures
 |   Design objectives   | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
 |-----------------------|---------|----------|----------|----------|----------|
-|Safety||||||
-|Ease of Use||||||
-|Portability||||||
-|Use of standard parts||||||
-|Cost||||||
-|Score(+)||||||
-|score(-)||||||
+|Safety|8|+|+|Datum|-|
+|Ease of Use|6|++|-|Datum|-|
+|Portability|7|0|0|Datum|0|
+|Use of standard parts|6|+|+|Datum|-|
+|Cost|3|-|-|Datum|++|
+|Score(+)||26|14|0|6|
+|Score(-)||3|9|0|20|
+|Total||23|5|0|-14|
 
 ### Justification for score
 
@@ -33,7 +34,7 @@
 ## Subsystem List
 |Sl.no|    Subsystem     |
 |-----|------------------|
-|1|Movement on rope|
+|1| Motion of Bot|
 |2| Notifications |
 |3| Payload |
 |4| Controls |

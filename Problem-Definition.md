@@ -37,7 +37,7 @@
 
 # ``` Problem Definition 1.1```
 
-**There is a need of construction of a semi-automatic, light- weighted, battery-operated robot which can walk on the rope with a payload of any shape. Also, the bot must be user-friendly.**
+**There is a need for the construction of a semi-automatic, light-weighted, battery-operated robot that can walk on the rope with a payload of any shape. Also, the bot must be user-friendly.**
 
 
 
@@ -54,7 +54,7 @@
 
 # ``` Problem Definition 1.2```
 
-**There is a need of construction of a semi-automatic, light- weighted, battery-operated robot which can walk on the rope with a payload of any shape. Also, the bot must be user-friendly. The minimum distance it should cover is 3m. The cost of construction shouldn’t exceed Rs.4000 and of dimensions less than 2ftX2ftX2ft. The maximum payload to carry is 200g and should be completed within 3 months of time.**
+**There is a need for the construction of a semi-automatic, light-weighted, battery-operated robot that can walk on the rope with a payload of any shape. Also, the bot must be user-friendly. The minimum distance it should cover is 3m. The cost of construction shouldn’t exceed Rs.4000 and of dimensions less than 2ftX2ftX2ft. The maximum payload to carry is 200g and should be completed within 3 months of time.**
 
 
 
@@ -72,6 +72,6 @@
 
 # ``` Problem Definition 1.3```
 
-**There is a need of construction of a semi-automatic, light- weighted, battery-operated robot which can walk on the rope with a payload of any shape. Also, the bot must be user-friendly. The minimum distance it should cover is 3m. The cost of construction shouldn’t exceed Rs.4000 and of dimensions less than 2ftX2ftX2ft. The maximum payload to carry is 200g and should be completed within 3 months of time. The bot is required to walk on different kinds of ropes with a payload hanging from it and be able to accept user inputs. The bot should also notify the user on START and STOP. The battery used must be rechargeable. It should detect the obstacles on the way and alert the user.
+**There is a need for the construction of a semi-automatic, light-weighted, battery-operated robot that can walk on the rope with a payload of any shape. Also, the bot must be user-friendly. The minimum distance it should cover is 3m. The cost of construction shouldn’t exceed Rs.4000 and of dimensions less than 2ftX2ftX2ft. The maximum payload to carry is 200g and should be completed within 3 months of time. The bot is required to walk on different kinds of ropes with a payload hanging from it and be able to accept user inputs. The bot should also notify the user on START and STOP. The battery used must be rechargeable. It should detect the obstacles on the way and alert the user.**
 
 

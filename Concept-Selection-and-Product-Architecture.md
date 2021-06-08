@@ -1,3 +1,29 @@
+# Concept selection
+## PUGH Chart
+### Task 1: Assign weights to the objectives
+|  Objective   | Weights |
+|--------------|---------|
+|Safety||
+|Ease of Use||
+|Portability||
+|Use of standard parts||
+|Cost||
+
+### Task 2 : Write Pugh chart for the 4 alternative designs shown in figures
+|   Design objectives   | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
+|-----------------------|---------|----------|----------|----------|----------|
+|Safety||||||
+|Ease of Use||||||
+|Portability||||||
+|Use of standard parts||||||
+|Cost||||||
+|Score(+)||||||
+|score(-)||||||
+
+### Justification for score
+
+
+
 # Product Architecture
 >>
 ## Subsystem List

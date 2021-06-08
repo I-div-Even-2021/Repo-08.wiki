@@ -115,7 +115,17 @@ The power supply of the proposed system is 12V DC voltage which is supplied by a
 
 
 ## Cost
-This device costs less than Rs.4,000. 
+
+|SL.NO| Components Used| Price(in Rs)|
+|-----|----------------|-------------|
+|1|Arduino Mega 2560 with cables|900.00|
+|2|DC Motor|180.00|
+|3|Motor Drive|50.00|
+|4|Bluetooth Module|240.00|
+|5|Stepper Motor|200.00|
+|6|Voltage Regulator|100.00|
+|7|IC Socket|20.00|
+|8|Servo Motor|200.00|
 
 
 

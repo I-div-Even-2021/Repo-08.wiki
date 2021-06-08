@@ -26,6 +26,9 @@
 
 # Product Architecture
 >>
+
+## Function clustering:
+
 ## Subsystem List
 |Sl.no|    Subsystem     |
 |-----|------------------|

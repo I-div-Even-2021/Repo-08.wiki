@@ -30,7 +30,6 @@
 * It is light-weight.
 * It is User Friendly.
 * The Bot is powered by a battery.
-* The Payload is hanged at the bottom of the bot.
 * The Payload can be of any shape.
 
 >
@@ -38,7 +37,7 @@
 
 # ``` Problem Definition 1.1```
 
-**There is a need of construction of a semi-automatic, light- weighted, battery-operated robot which can walk on the rope with a payload of any shape hanging from it of any desired shape. Also, the bot must be easy to operate and able to walk on different kinds of ropes.**
+**There is a need of construction of a semi-automatic, light- weighted, battery-operated robot which can walk on the rope with a payload of any shape. Also, the bot must be user-friendly.**
 
 
 
@@ -55,25 +54,24 @@
 
 # ``` Problem Definition 1.2```
 
-**There is a need of construction of a semi-automatic, light- weighted, battery-operated robot which can walk on the rope with a payload of any shape hanging from it of any desired shape. Also, the bot must be easy to operate and able to walk on different kinds of ropes. The minimum distance it should cover is 3m. The cost of construction shouldn’t exceed Rs.4000 and of dimensions less than 2ftX2ftX2ft. The maximum payload to carry is 200g and should be completed within 3 months of time.**
+**There is a need of construction of a semi-automatic, light- weighted, battery-operated robot which can walk on the rope with a payload of any shape. Also, the bot must be user-friendly. The minimum distance it should cover is 3m. The cost of construction shouldn’t exceed Rs.4000 and of dimensions less than 2ftX2ftX2ft. The maximum payload to carry is 200g and should be completed within 3 months of time.**
 
 
 
 # Identifying Client's Functions
 
-* The Bot walks on ropes.
-* It can be stopped and start in between with the help of a controller.
+* It can accepts user inputs.
 * The Bot must be able to walk on different kinds of ropes.
-* It can alert the user during start, stop and emergencies.
-* The bot should facilitate infra-red rays to locate objects nearby and alert the user.
-* The user can set the ON and OFF of the use of the infra-red rays.
+* It can notify the user during start and stop.
+* The bot should be able to locate objects nearby and alert the user and stop.
 * The battery must be rechargeable.
+* Payload is hanged at the bottom of the bot.
 
 
 
 
 # ``` Problem Definition 1.3```
 
-**There is a need of construction of a semi-automatic, light- weighted, battery-operated robot which can walk on the rope with a payload of any shape hanging from it of any desired shape. Also, the bot must be easy to operate and able to walk on different kinds of ropes. The minimum distance it should cover is 3m. The cost of construction shouldn’t exceed Rs.4000 and of dimensions less than 2ftX2ftX2ft. The maximum payload to carry is 200g and should be completed within 3 months of time. The bot is required to walk on ropes and be controlled to start and stop with a help of controller which alerts the user on doing so. The bot should also automatically stop when encountered by an object on the way using infrared rays, whose ON and OFF situations can be set by the user.**
+**There is a need of construction of a semi-automatic, light- weighted, battery-operated robot which can walk on the rope with a payload of any shape. Also, the bot must be user-friendly. The minimum distance it should cover is 3m. The cost of construction shouldn’t exceed Rs.4000 and of dimensions less than 2ftX2ftX2ft. The maximum payload to carry is 200g and should be completed within 3 months of time. The bot is required to walk on different kinds of ropes with a payload hanging from it and be able to accept user inputs. The bot should also notify the user on START and STOP. The battery used must be rechargeable. It should detect the obstacles on the way and alert the user.
 
 

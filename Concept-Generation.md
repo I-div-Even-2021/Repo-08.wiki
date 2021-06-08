@@ -5,15 +5,15 @@
 # Functions From Designer's Perspective
 * Receive user input.
 * Carry the load. 
-* Speed of the bot can be controlled.
+* Speed of the bot must be constant.
 * Detect any obstacle.
 * Stop the Bot.
-* Bot walks on different kinds of rope.
+* Grip the rope
 * Notify the user during start and stop of the bot.
 * The battery must be rechargeable.
-* Indicate battery power status.
-* Display distance travelled.
-* Alert when battery drops below 20%.
+* Traverse on rope
+* Alert when obstacles detected
+* Switch ON/OFF
 
 # Function Tree
 

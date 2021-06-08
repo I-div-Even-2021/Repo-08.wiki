@@ -19,5 +19,7 @@
 
 # Morphological chart
 
+https://user-images.githubusercontent.com/83869157/121182136-69b87f00-c880-11eb-8e49-805f291e7dc2.jpg
+
 
 

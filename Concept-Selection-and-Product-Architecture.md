@@ -1,6 +1,6 @@
 # Concept selection
 
-## Design:
+## Designs:
 ### Design 1:
 <img src="https://user-images.githubusercontent.com/83869157/121298192-15a9ab00-c911-11eb-8195-c50fa1940fff.png">
 
@@ -14,7 +14,7 @@
 <img src="https://user-images.githubusercontent.com/83869157/121298270-383bc400-c911-11eb-81d9-c1787e1d4e7e.png">
 
 ## PUGH Chart
-### Task 1: Assign weights to the objectives
+###  Assign weights to the objectives
 |  Objective   | Weights |
 |--------------|---------|
 |Safety|8|
@@ -23,7 +23,7 @@
 |Use of standard parts|6|
 |Cost|3|
 
-### Task 2 : Write Pugh chart for the 4 alternative designs shown in figures
+### Pugh chart for the 4 alternative designs shown in figures
 |   Design objectives   | Weights | Design 1 | Design 2 | Design 3 | Design 4 |
 |-----------------------|---------|----------|----------|----------|----------|
 |Safety|8|+|+|Datum|-|
@@ -37,8 +37,50 @@
 
 ### Justification for score
 
+ **Design 1**
 
+| Objective | Score Allocated | Justification for the score |
+|-----------|-----------------|-----------------------------|
+| Safety | 8 | The design has four clamps which makes it's walking on the rope safe. |
+| Easy of Use |12 | It is operated by a switch and controls are given by Bluetooth which makes it easier to use. |
+| Portability | 0| The design is of same size and weight as others, thus, portability is the same. |
+| Use of Standard Parts |6 | It consists of actuators , gears and sensors. |
+| Cost |-3 | The use of standard parts makes the design a bit costly, |
 
+**Design 2**
+
+| Objective | Score Allocated | Justification for the score |
+|-----------|-----------------|-----------------------------|
+| Safety | 8| Rollers and claws makes the mobility on the rope safe and stable. |
+| Easy of Use | -6| The movement commands are given by a controller, making it's operation difficult. |
+| Portability | 0| The design is of same size and weight as others, thus, portability is the same. |
+| Use of Standard Parts | 6| It consists of Arduino, rollers and clamps. |
+| Cost | -3| The use of standard parts makes the design a bit costly. |
+
+**Design 3**
+
+| Objective | Score Allocated | Justification for the score |
+|-----------|-----------------|-----------------------------|
+| Safety | 0| Reference |
+| Easy of Use |0 | Reference |
+| Portability | 0| Reference |
+| Use of Standard Parts |0 | Reference |
+| Cost |0 | Reference |
+
+**Design 4**
+
+| Objective | Score Allocated | Justification for the score |
+|-----------|-----------------|-----------------------------|
+| Safety |-8 | Use of two clamps with only one gear support is not reliable when it comes to walking on the rope. |
+| Easy of Use |-6 | The inputs are from a computer, which makes the operation difficult. |
+| Portability | 0| The design is of same size and weight as others, thus, portability is the same. |
+| Use of Standard Parts |-6 | It consists of simple materials like gears and clamps. |
+| Cost | 6| Use of simple materials makes it cost-effective. |
+
+# Selected Design
+
+### Design 1:
+<img src="https://user-images.githubusercontent.com/83869157/121298192-15a9ab00-c911-11eb-8195-c50fa1940fff.png">
 
 # Product Architecture
 >>

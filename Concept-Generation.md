@@ -22,7 +22,8 @@
 
 <img src="https://user-images.githubusercontent.com/83869157/121182136-69b87f00-c880-11eb-8e49-805f291e7dc2.jpg">
 
-# Designs:
+# Concept generation 
+## Designs:
 ### Design 1:
 <img src="https://user-images.githubusercontent.com/83869157/121298192-15a9ab00-c911-11eb-8195-c50fa1940fff.png">
 
